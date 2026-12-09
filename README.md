@@ -9,4 +9,4 @@ npm install
 npm start
 ```
 
-The app opens on `http://localhost:3000`.
+The app opens on `http://localhost:5173`.
