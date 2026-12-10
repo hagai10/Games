@@ -8,8 +8,6 @@ In 2026 I moved it from Create React App to Vite.
 
 Needs Node 20.19 or newer.
 
-## Running
-
 ```
 npm install
 npm start
